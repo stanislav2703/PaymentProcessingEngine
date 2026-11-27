@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" role="img" aria-labelledby="title">
+  <title id="title">Система обработки платежей</title>
+  <rect width="80" height="80" rx="19" fill="#242039"/>
+  <g fill="none" stroke="#a297ff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20 35 40 24l20 11-20 11z"/>
+    <path d="m20 45 20 11 20-11M20 55l20 11 20-11"/>
+  </g>
+</svg>
